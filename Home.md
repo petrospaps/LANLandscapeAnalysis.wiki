@@ -3,14 +3,14 @@ Welcome to the LANLandscapeAnalysis wiki!
 Evaluation of Point of Interests for Location Aware Narratives
 The selection of points of interest in a location aware narrative has a substantial effect on the story and the user experience. In order to help minimise the risk of unsuitable locations for the narrative and ensure a pleasant user experience, further analysis on the selection of point of interest must be performed.
 Possible data sources:
-Local points of interest
-Listed buildings
-Metadata from location that people show interest e.g. geolocation data from Flickr
-Area safety data
-Time of the day, day in the week, and season in the year (it can be a very different experience accordingly)
-Park and green area locations
-Historical data from people walking around the area
-Crowdsource the suitability of locations
+*Local points of interest
+*Listed buildings
+*Metadata from location that people show interest e.g. geolocation data from Flickr
+*Area safety data
+*Time of the day, day in the week, and season in the year (it can be a very different experience accordingly)
+*Park and green area locations
+*Historical data from people walking around the area
+*Crowdsource the suitability of locations
 Outcome
 Sum of score and compare with authoring locations.
 Future Work
