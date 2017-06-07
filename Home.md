@@ -1,4 +1,4 @@
-Welcome to the LANLandscapeAnalysis wiki!
+Welcome to the Location Aware Narratives (LAN) LandscapeAnalysis wiki!
 
 Evaluation of Point of Interests for Location Aware Narratives
 The selection of points of interest in a location aware narrative has a substantial effect on the story and the user experience. In order to help minimise the risk of unsuitable locations for the narrative and ensure a pleasant user experience, further analysis on the selection of point of interest must be performed.
